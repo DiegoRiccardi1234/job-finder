@@ -1,7 +1,6 @@
 {
   "openrouter_free_models": [
     "baidu/ernie-5.5-flash-preview:free",
-    "cohere/north-mini-code:free",
     "dots-studio/dots-3-note-preview:free",
     "google/gemma-4-26b-a4b-it:free",
     "google/gemma-4-31b-it:free",
@@ -12,21 +11,20 @@
     "nvidia/nemotron-3.5-lightning:free",
     "nvidia/nemotron-3.5-super-vl:free",
     "particle-ai/particle-1:free",
-    "recursive/flint-v1.0:free",
-    "thinkingmachines/inkling-2-small:free"
+    "recursive/flint-v1.0:free"
   ],
   "pages": {
-    "cerebras_pricing": "a1f417547ddcadb4",
-    "google_pricing": "06e36c8154877753",
-    "google_rate_limits": "b0637fd3b0cd9e22",
+    "cerebras_pricing": "59e82ec2c3f47bd6",
+    "google_pricing": "0afac7d75f4937a4",
+    "google_rate_limits": "65083e040c83d686",
     "groq_limits": "11d9f0be3e0c7329",
-    "openrouter_limits": "cb4213ccf01eeebc"
+    "openrouter_limits": "97008063604a1385"
   },
   "stable_runs": {
     "cerebras_pricing": 0,
     "google_pricing": 0,
     "google_rate_limits": 0,
-    "groq_limits": 3,
+    "groq_limits": 4,
     "openrouter_limits": 0
   }
 }
